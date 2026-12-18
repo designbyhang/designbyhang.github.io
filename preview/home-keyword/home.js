@@ -1,3 +1,5 @@
+/* contact: data-e is the address in base64. Decode and open it only on click; never write it into the page. */
+(()=>{const b=document.querySelector('p.contact>button.mail');if(!b)return;b.addEventListener('click',()=>{let addr='';try{addr=atob(b.getAttribute('data-e')||'');}catch(e){return;}if(!addr||addr.indexOf('@')<1)return;const a=document.createElement('a');a.href=String.fromCharCode(109,97,105,108,116,111,58)+addr;a.click();});})();
 (()=>{const rail=document.getElementById('work'),strip=document.getElementById('strip'),dotsEl=document.getElementById('dots');
 const mqR=matchMedia('(prefers-reduced-motion: reduce)'),mqM=matchMedia('(max-width:640px),(orientation:portrait) and (max-width:1024px)');
 const cards=[...strip.children];let act=-1;
