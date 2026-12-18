@@ -259,7 +259,8 @@ button.poster-cta{appearance:none;border:0;border-radius:0;padding:0;margin:0;fo
 .home .brand{justify-self:start;width:fit-content}.home .brand:hover,.home .brand:focus-visible{color:var(--ink)!important;text-decoration:none}
 /* links: underline the text only, never the arrow */
 .contact a,.contact .mail{background:none!important}
-.contact .mail{appearance:none;border:0;padding:0;cursor:pointer;line-height:1}
+.contact .mail{appearance:none;border:0;padding:0;cursor:pointer;line-height:1;text-transform:none!important}
+.contact .mail.ax{--ax-gap:5.92px}
 .contact a .t,.contact .mail .t{background:linear-gradient(currentColor,currentColor) 0 100%/0 1px no-repeat;transition:background-size .3s var(--ease)}
 .contact a:hover .t,.contact a:focus-visible .t,.contact .mail:hover .t,.contact .mail:focus-visible .t{background-size:100% 1px}
 @media (prefers-reduced-motion:reduce){.contact a .t,.contact .mail .t{transition:none}}
